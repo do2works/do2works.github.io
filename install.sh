@@ -9,7 +9,7 @@ case "$(uname -s)-$(uname -m)" in
 esac
 if [ "$(uname -s)" = Linux ] && ldd --version 2>&1 | grep -qi musl; then target="$target-musl"; fi
 case "$target" in
-  macos-arm64) file='do2-macos-arm64-0.1.0.tgz'; sha='5fc3602a20b5db84f26904d5eeeba6ad91c6573aa297b51298f871cfcb214e24' ;;
+  macos-arm64) file='do2-macos-arm64-0.1.0.tgz'; sha='4c4be9a377ed42d31af05ec1d246e9da74e5df7c4a4c3b8d121217d0ffd9e1f9' ;;
   *) echo "本次发行不包含 $target" >&2; exit 1 ;;
 esac
 
