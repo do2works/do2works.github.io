@@ -9,9 +9,14 @@
     "targets": {
       "macos-arm64": {
         "url": "https://github.com/do2works/releases/releases/download/v0.1.0/do2-macos-arm64-0.1.0.tgz",
-        "size": 5958919,
-        "sha256": "0a4dbb5365b739fed83e6864a5f0b7cdbf27c073b107afde816fae305a1117ba"
+        "size": 6087140,
+        "sha256": "5fc3602a20b5db84f26904d5eeeba6ad91c6573aa297b51298f871cfcb214e24"
       }
+    },
+    "android": {
+      "version": "0.1.0",
+      "sha256": "132000748cb4ad1189821183aa584437c1906a5faf184d9548435e0d373f88ca",
+      "url": "https://github.com/do2works/releases/releases/download/android-v0.1.0/do2-android-0.1.0.apk"
     },
     "distributions": [
       {
