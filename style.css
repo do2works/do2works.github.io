@@ -1926,6 +1926,28 @@ footer {
   gap: 20px;
 }
 
+.footer-links summary {
+  cursor: pointer;
+}
+
+.footer-inner:has(details[open]),
+.footer-links:has(details[open]) {
+  align-items: baseline;
+}
+
+.notices {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  gap: 8px 16px;
+  margin-top: 14px;
+}
+
+.notices a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer-links summary:hover,
 .footer-links a:hover {
   color: var(--ink);
 }
