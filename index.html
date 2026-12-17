@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>do2 · 安装指南</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        background: #111318;
+        color: #f4f6ff;
+        font:
+          16px/1.75 system-ui,
+          sans-serif;
+      }
+      body {
+        margin: 0 auto;
+        padding: 0 6vw;
+        max-width: 760px;
+      }
+      header,
+      footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 24px 0;
+      }
+      header {
+        border-bottom: 1px solid #30333b;
+      }
+      strong {
+        display: flex;
+        align-items: center;
+        font-size: 24px;
+        letter-spacing: -1px;
+      }
+      svg {
+        width: 52px;
+        margin-left: -8px;
+      }
+      a {
+        color: #9eceff;
+        text-underline-offset: 5px;
+      }
+      header a,
+      footer {
+        font-size: 14px;
+      }
+      main {
+        padding: clamp(42px, 9vw, 88px) 0;
+      }
+      h1 {
+        font-size: clamp(34px, 6vw, 52px);
+        letter-spacing: -0.04em;
+        line-height: 1.2;
+        margin: 18px 0;
+      }
+      h2 {
+        font-size: 20px;
+        margin-top: 36px;
+      }
+      p,
+      footer {
+        color: #b6bdcb;
+      }
+      small {
+        color: #80ddcf;
+        font: 14px monospace;
+      }
+      small:before {
+        content: "";
+        display: inline-block;
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: currentColor;
+        margin-right: 10px;
+      }
+      pre {
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+        border: 1px solid #343b48;
+        background: #1b1f28;
+        padding: 18px;
+        border-radius: 12px;
+        user-select: all;
+      }
+      code,
+      pre {
+        color: #b1dafa;
+        font:
+          15px/1.75 ui-monospace,
+          monospace;
+      }
+      footer {
+        border-top: 1px solid #30333b;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <strong><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="630" y1="480" x2="750" y2="740"><stop offset="0" stop-color="#FF76A8"/><stop offset=".333" stop-color="#7289FF"/><stop offset=".667" stop-color="#4CC9F0"/><stop offset="1" stop-color="#FFB380"/></linearGradient></defs>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M630 480 L750 610 L630 740" stroke="url(#g)" stroke-width="72"/>
+<circle cx="340" cy="610" r="150" stroke="#fff" stroke-width="76"/>
+<path d="M490 308 L490 722" stroke="#fff" stroke-width="76"/>
+<path d="M710 480 L830 610 L710 740" stroke="#fff" stroke-width="72"/>
+</g></svg>
+do2</strong><a href="https://github.com/do2works/releases/releases">发行记录 ↗</a>
+    </header>
+    <main>
+      <!-- installation -->
+      <small>邀请内测</small>
+      <h1>安装 do2</h1>
+      <p>让 AI 助手操作浏览器、桌面和 Android 设备。公开安装包尚未发布，收到内测包后可按以下步骤安装。</p>
+      <h2>01　安装命令行工具</h2>
+      <p>将原生压缩包与安装脚本放在同一目录，在该目录打开终端。只运行来自可信渠道的脚本。</p>
+      <p>macOS 或 Linux</p>
+      <pre>sh ./install.sh</pre>
+      <p>Windows PowerShell</p>
+      <pre>.\install.ps1</pre>
+      <!-- end -->
+      <h2>02　连接 Chrome</h2>
+      <p>
+        浏览器功能目前仅限已获授权的 Google 账号。按安装向导添加扩展，打开 do2
+        侧边栏。可在新终端运行以下命令查看扩展入口。
+      </p>
+      <pre>do2 browser extension info</pre>
+      <h2>03　检查连接</h2>
+      <pre>do2 status</pre>
+      <p>如果没有连接成功，运行 <code>do2 doctor</code> 查看原因。</p>
+    </main>
+    <footer>do2<a href="https://github.com/do2works">GitHub ↗</a></footer>
+  </body>
+</html>
