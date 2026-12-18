@@ -18,7 +18,7 @@ trap 'rm -rf "$tmp"' EXIT
 trap 'exit 1' HUP INT TERM
 base=${DO2_DOWNLOAD_URL-'https://github.com/do2works/releases/releases/download/v0.1.1'}
 if [ -n "$base" ]; then
-  echo "正在下载 $file…"
+  echo "正在下载 ${file}…"
   curl --proto '=https' --proto-redir '=https' -fsSL "${base%/}/$file" -o "$tmp/$file"
 else
   cp "$(dirname "$0")/$file" "$tmp/$file"
