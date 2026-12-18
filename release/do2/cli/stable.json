@@ -4,13 +4,13 @@
   "artifact": "cli",
   "channel": "stable",
   "release": {
-    "version": "0.1.0",
+    "version": "0.1.1",
     "rollout_percent": 100,
     "targets": {
       "macos-arm64": {
-        "url": "https://github.com/do2works/releases/releases/download/v0.1.0/do2-macos-arm64-0.1.0.tgz",
-        "size": 6089792,
-        "sha256": "4c4be9a377ed42d31af05ec1d246e9da74e5df7c4a4c3b8d121217d0ffd9e1f9"
+        "url": "https://github.com/do2works/releases/releases/download/v0.1.1/do2-macos-arm64-0.1.1.tgz",
+        "size": 6080523,
+        "sha256": "7e9e44242bde5614082ae3fd70d6fbcc6522a58be018752ac5f1e74f13f32b1e"
       }
     },
     "android": {
